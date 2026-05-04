@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="15" result="Passed" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.036123">
+  <test-suite type="TestSuite" id="1000" name="PepelulkaRacers" fullname="PepelulkaRacers" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.036123" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1022" name="PepelulkaRacers.EditModeTests.dll" fullname="/Users/pepelulka/mai/games/PepelulkaRacers/Library/ScriptAssemblies/PepelulkaRacers.EditModeTests.dll" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.032114" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="38480" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1023" name="PepelulkaRacers" fullname="PepelulkaRacers" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.031823" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1024" name="Tests" fullname="PepelulkaRacers.Tests" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.031684" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1025" name="EditMode" fullname="PepelulkaRacers.Tests.EditMode" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.031502" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="CollisionDamageEvaluatorTests" fullname="PepelulkaRacers.Tests.EditMode.CollisionDamageEvaluatorTests" classname="PepelulkaRacers.Tests.EditMode.CollisionDamageEvaluatorTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.015609" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1003" name="EvaluateImpact_AppliesImpactMultiplierToDamageAndNitroGain" fullname="PepelulkaRacers.Tests.EditMode.CollisionDamageEvaluatorTests.EvaluateImpact_AppliesImpactMultiplierToDamageAndNitroGain" methodname="EvaluateImpact_AppliesImpactMultiplierToDamageAndNitroGain" classname="PepelulkaRacers.Tests.EditMode.CollisionDamageEvaluatorTests" runstate="Runnable" seed="116818076" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.007290" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1002" name="EvaluateImpact_ConvertsImpactIntoDamageAndNitroGain" fullname="PepelulkaRacers.Tests.EditMode.CollisionDamageEvaluatorTests.EvaluateImpact_ConvertsImpactIntoDamageAndNitroGain" methodname="EvaluateImpact_ConvertsImpactIntoDamageAndNitroGain" classname="PepelulkaRacers.Tests.EditMode.CollisionDamageEvaluatorTests" runstate="Runnable" seed="296228529" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.000160" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1004" name="OvalTrackLayoutTests" fullname="PepelulkaRacers.Tests.EditMode.OvalTrackLayoutTests" classname="PepelulkaRacers.Tests.EditMode.OvalTrackLayoutTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.003489" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1005" name="BuildCheckpointRing_ReturnsRequestedCountWithSaneCoordinates" fullname="PepelulkaRacers.Tests.EditMode.OvalTrackLayoutTests.BuildCheckpointRing_ReturnsRequestedCountWithSaneCoordinates" methodname="BuildCheckpointRing_ReturnsRequestedCountWithSaneCoordinates" classname="PepelulkaRacers.Tests.EditMode.OvalTrackLayoutTests" runstate="Runnable" seed="1306680145" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.002765" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1006" name="RaceCountdownStateTests" fullname="PepelulkaRacers.Tests.EditMode.RaceCountdownStateTests" classname="PepelulkaRacers.Tests.EditMode.RaceCountdownStateTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.003232" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1008" name="RaceManager_CreationStartsCountdownAndLocksControl" fullname="PepelulkaRacers.Tests.EditMode.RaceCountdownStateTests.RaceManager_CreationStartsCountdownAndLocksControl" methodname="RaceManager_CreationStartsCountdownAndLocksControl" classname="PepelulkaRacers.Tests.EditMode.RaceCountdownStateTests" runstate="Runnable" seed="574857714" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.002485" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1007" name="Tick_TransitionsFromNumbersToGoThenFinished" fullname="PepelulkaRacers.Tests.EditMode.RaceCountdownStateTests.Tick_TransitionsFromNumbersToGoThenFinished" methodname="Tick_TransitionsFromNumbersToGoThenFinished" classname="PepelulkaRacers.Tests.EditMode.RaceCountdownStateTests" runstate="Runnable" seed="484026885" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.000232" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1009" name="RaceStandingsCalculatorTests" fullname="PepelulkaRacers.Tests.EditMode.RaceStandingsCalculatorTests" classname="PepelulkaRacers.Tests.EditMode.RaceStandingsCalculatorTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.003816" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1012" name="CreateSnapshot_UsesParticipantState" fullname="PepelulkaRacers.Tests.EditMode.RaceStandingsCalculatorTests.CreateSnapshot_UsesParticipantState" methodname="CreateSnapshot_UsesParticipantState" classname="PepelulkaRacers.Tests.EditMode.RaceStandingsCalculatorTests" runstate="Runnable" seed="2047864553" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.000716" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1011" name="RaceParticipant_AdvancesOnlyOnExpectedCheckpointOrder_AndFinishesAtLapTarget" fullname="PepelulkaRacers.Tests.EditMode.RaceStandingsCalculatorTests.RaceParticipant_AdvancesOnlyOnExpectedCheckpointOrder_AndFinishesAtLapTarget" methodname="RaceParticipant_AdvancesOnlyOnExpectedCheckpointOrder_AndFinishesAtLapTarget" classname="PepelulkaRacers.Tests.EditMode.RaceStandingsCalculatorTests" runstate="Runnable" seed="711821667" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.000397" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1010" name="Sort_OrdersByLapThenCheckpointThenProgressDescending" fullname="PepelulkaRacers.Tests.EditMode.RaceStandingsCalculatorTests.Sort_OrdersByLapThenCheckpointThenProgressDescending" methodname="Sort_OrdersByLapThenCheckpointThenProgressDescending" classname="PepelulkaRacers.Tests.EditMode.RaceStandingsCalculatorTests" runstate="Runnable" seed="1580827301" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.002129" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1013" name="VehicleDamageStateTests" fullname="PepelulkaRacers.Tests.EditMode.VehicleDamageStateTests" classname="PepelulkaRacers.Tests.EditMode.VehicleDamageStateTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.003592" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1015" name="ApplyPartDamage_DetachedBumperIncreasesImpactMultiplier" fullname="PepelulkaRacers.Tests.EditMode.VehicleDamageStateTests.ApplyPartDamage_DetachedBumperIncreasesImpactMultiplier" methodname="ApplyPartDamage_DetachedBumperIncreasesImpactMultiplier" classname="PepelulkaRacers.Tests.EditMode.VehicleDamageStateTests" runstate="Runnable" seed="1376208406" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.002006" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1016" name="ApplyPartDamage_DetachedHoodReducesOverheatPulseMultiplier" fullname="PepelulkaRacers.Tests.EditMode.VehicleDamageStateTests.ApplyPartDamage_DetachedHoodReducesOverheatPulseMultiplier" methodname="ApplyPartDamage_DetachedHoodReducesOverheatPulseMultiplier" classname="PepelulkaRacers.Tests.EditMode.VehicleDamageStateTests" runstate="Runnable" seed="779486323" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.000203" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1014" name="ApplyPartDamage_DetachedWheelAddsSteeringAndAccelerationPenalties" fullname="PepelulkaRacers.Tests.EditMode.VehicleDamageStateTests.ApplyPartDamage_DetachedWheelAddsSteeringAndAccelerationPenalties" methodname="ApplyPartDamage_DetachedWheelAddsSteeringAndAccelerationPenalties" classname="PepelulkaRacers.Tests.EditMode.VehicleDamageStateTests" runstate="Runnable" seed="1440218713" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.000204" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1017" name="DetachedHood_CausesPeriodicEnginePowerDips" fullname="PepelulkaRacers.Tests.EditMode.VehicleDamageStateTests.DetachedHood_CausesPeriodicEnginePowerDips" methodname="DetachedHood_CausesPeriodicEnginePowerDips" classname="PepelulkaRacers.Tests.EditMode.VehicleDamageStateTests" runstate="Runnable" seed="1761198460" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.000305" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="TestFixture" id="1018" name="VehicleNitroStateTests" fullname="PepelulkaRacers.Tests.EditMode.VehicleNitroStateTests" classname="PepelulkaRacers.Tests.EditMode.VehicleNitroStateTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.000953" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1019" name="AddCharge_ClampsToMax_AndSetsReadyWhenThresholdReached" fullname="PepelulkaRacers.Tests.EditMode.VehicleNitroStateTests.AddCharge_ClampsToMax_AndSetsReadyWhenThresholdReached" methodname="AddCharge_ClampsToMax_AndSetsReadyWhenThresholdReached" classname="PepelulkaRacers.Tests.EditMode.VehicleNitroStateTests" runstate="Runnable" seed="454062383" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.000205" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1020" name="TrySpend_FailsWhenChargeIsBelowRequestedAmount" fullname="PepelulkaRacers.Tests.EditMode.VehicleNitroStateTests.TrySpend_FailsWhenChargeIsBelowRequestedAmount" methodname="TrySpend_FailsWhenChargeIsBelowRequestedAmount" classname="PepelulkaRacers.Tests.EditMode.VehicleNitroStateTests" runstate="Runnable" seed="895333364" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.000105" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1021" name="TrySpend_SucceedsAndReducesChargeByRequestedAmount" fullname="PepelulkaRacers.Tests.EditMode.VehicleNitroStateTests.TrySpend_SucceedsAndReducesChargeByRequestedAmount" methodname="TrySpend_SucceedsAndReducesChargeByRequestedAmount" classname="PepelulkaRacers.Tests.EditMode.VehicleNitroStateTests" runstate="Runnable" seed="509762270" result="Passed" start-time="2026-05-04 20:29:35Z" end-time="2026-05-04 20:29:35Z" duration="0.000095" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /Users/pepelulka/Library/Application Support/DefaultCompany/PepelulkaRacers/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

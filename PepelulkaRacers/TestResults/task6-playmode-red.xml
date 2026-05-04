@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="2" result="Failed(Child)" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-05-04 20:32:49Z" end-time="2026-05-04 20:32:49Z" duration="0.0393147">
+  <test-suite type="TestSuite" id="1011" name="PepelulkaRacers" fullname="PepelulkaRacers" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-05-04 20:32:49Z" end-time="2026-05-04 20:32:49Z" duration="0.039315" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1004" name="PepelulkaRacers.PlayModeTests.dll" fullname="/Users/pepelulka/mai/games/PepelulkaRacers/Library/ScriptAssemblies/PepelulkaRacers.PlayModeTests.dll" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-05-04 20:32:49Z" end-time="2026-05-04 20:32:49Z" duration="0.035721" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="39412" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1005" name="PepelulkaRacers" fullname="PepelulkaRacers" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-05-04 20:32:49Z" end-time="2026-05-04 20:32:49Z" duration="0.035435" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestSuite" id="1006" name="Tests" fullname="PepelulkaRacers.Tests" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-05-04 20:32:49Z" end-time="2026-05-04 20:32:49Z" duration="0.035328" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-suite type="TestSuite" id="1007" name="PlayMode" fullname="PepelulkaRacers.Tests.PlayMode" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-05-04 20:32:49Z" end-time="2026-05-04 20:32:49Z" duration="0.035220" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <failure>
+              <message><![CDATA[One or more child tests had errors]]></message>
+            </failure>
+            <test-suite type="TestFixture" id="1001" name="GeneratedRaceSceneSmokeTests" fullname="PepelulkaRacers.Tests.PlayMode.GeneratedRaceSceneSmokeTests" classname="PepelulkaRacers.Tests.PlayMode.GeneratedRaceSceneSmokeTests" runstate="Runnable" testcasecount="2" result="Failed" site="Child" start-time="2026-05-04 20:32:49Z" end-time="2026-05-04 20:32:49Z" duration="0.034807" total="2" passed="1" failed="1" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <failure>
+                <message><![CDATA[One or more child tests had errors]]></message>
+              </failure>
+              <test-case id="1002" name="Bootstrap_GeneratesRaceRootAndCheckpointGates" fullname="PepelulkaRacers.Tests.PlayMode.GeneratedRaceSceneSmokeTests.Bootstrap_GeneratesRaceRootAndCheckpointGates" methodname="Bootstrap_GeneratesRaceRootAndCheckpointGates" classname="PepelulkaRacers.Tests.PlayMode.GeneratedRaceSceneSmokeTests" runstate="Runnable" seed="2067996836" result="Failed" start-time="2026-05-04 20:32:49Z" end-time="2026-05-04 20:32:49Z" duration="0.027156" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <failure>
+                  <message><![CDATA[  Expected PepelulkaRacers.AI.AIDriverController to exist.
+  Expected: not null
+  But was:  null
+]]></message>
+                  <stack-trace><![CDATA[at PepelulkaRacers.Tests.PlayMode.GeneratedRaceSceneSmokeTests+<Bootstrap_GeneratesRaceRootAndCheckpointGates>d__4.MoveNext () [0x00497] in /Users/pepelulka/mai/games/PepelulkaRacers/Assets/Tests/PlayMode/GeneratedRaceSceneSmokeTests.cs:106
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in ./Library/PackageCache/com.unity.test-framework@76560ee600cb/UnityEngine.TestRunner/NUnitExtensions/Attributes/TestEnumerator.cs:44
+]]></stack-trace>
+                </failure>
+              </test-case>
+              <test-case id="1003" name="DestroyingBootstrap_CleansUpOwnedGenerator" fullname="PepelulkaRacers.Tests.PlayMode.GeneratedRaceSceneSmokeTests.DestroyingBootstrap_CleansUpOwnedGenerator" methodname="DestroyingBootstrap_CleansUpOwnedGenerator" classname="PepelulkaRacers.Tests.PlayMode.GeneratedRaceSceneSmokeTests" runstate="Runnable" seed="1821287531" result="Passed" start-time="2026-05-04 20:32:49Z" end-time="2026-05-04 20:32:49Z" duration="0.001674" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /Users/pepelulka/Library/Application Support/DefaultCompany/PepelulkaRacers/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

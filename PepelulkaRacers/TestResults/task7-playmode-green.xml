@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-05-04 20:43:20Z" end-time="2026-05-04 20:43:20Z" duration="0.31872">
+  <test-suite type="TestSuite" id="1011" name="PepelulkaRacers" fullname="PepelulkaRacers" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-05-04 20:43:20Z" end-time="2026-05-04 20:43:20Z" duration="0.318720" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1004" name="PepelulkaRacers.PlayModeTests.dll" fullname="/Users/pepelulka/mai/games/PepelulkaRacers/Library/ScriptAssemblies/PepelulkaRacers.PlayModeTests.dll" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-05-04 20:43:20Z" end-time="2026-05-04 20:43:20Z" duration="0.315441" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="42520" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1005" name="PepelulkaRacers" fullname="PepelulkaRacers" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-05-04 20:43:20Z" end-time="2026-05-04 20:43:20Z" duration="0.315232" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1006" name="Tests" fullname="PepelulkaRacers.Tests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-05-04 20:43:20Z" end-time="2026-05-04 20:43:20Z" duration="0.315093" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1007" name="PlayMode" fullname="PepelulkaRacers.Tests.PlayMode" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-05-04 20:43:20Z" end-time="2026-05-04 20:43:20Z" duration="0.314934" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="GeneratedRaceSceneSmokeTests" fullname="PepelulkaRacers.Tests.PlayMode.GeneratedRaceSceneSmokeTests" classname="PepelulkaRacers.Tests.PlayMode.GeneratedRaceSceneSmokeTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-05-04 20:43:20Z" end-time="2026-05-04 20:43:20Z" duration="0.314509" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1002" name="Bootstrap_GeneratesRaceRootAndCheckpointGates" fullname="PepelulkaRacers.Tests.PlayMode.GeneratedRaceSceneSmokeTests.Bootstrap_GeneratesRaceRootAndCheckpointGates" methodname="Bootstrap_GeneratesRaceRootAndCheckpointGates" classname="PepelulkaRacers.Tests.PlayMode.GeneratedRaceSceneSmokeTests" runstate="Runnable" seed="1313945196" result="Passed" start-time="2026-05-04 20:43:20Z" end-time="2026-05-04 20:43:20Z" duration="0.309131" asserts="0">
+                <properties>
+                  <property name="_JOINTYPE" value="UnityCombinatorial" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /Users/pepelulka/Library/Application Support/DefaultCompany/PepelulkaRacers/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
